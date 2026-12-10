@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "outDir": "dist",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": false,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "@services": ["./src/services/index.ts"],
+      "@services/*": ["./src/services/*/index.ts"],
+      "@tools": ["./src/tools/index.ts"],
+      "@tools/*": ["./src/tools/*/index.ts"],
+      "@utils": ["./src/utils/index.ts"],
+      "@prompts": ["./src/prompts/index.ts"],
+      "@contracts": ["./src/types/index.ts"]
+    }
+  },
+  "include": ["src", "test", "vitest.config.ts"]
+}

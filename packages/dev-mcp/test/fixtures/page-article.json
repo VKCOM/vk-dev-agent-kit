@@ -1,0 +1,15 @@
+{
+  "code": 200,
+  "page": {
+    "type": "article",
+    "contents": {
+      "type": "article",
+      "title": "VK Games | Разработка | API-вызовы в игре",
+      "description": "Синтетическая статья для проверки Markdown.",
+      "text": "# API-вызовы в играх\n\nТестовый текст со ссылкой на [`VKWebAppGetConfig`](bridge/VKWebAppGetConfig).\n\n## Пример\n\n```js\nconst example = true;\n```",
+      "path": "games/development/api-calls",
+      "page_id": "games__development__api-calls",
+      "is_hidden": false
+    }
+  }
+}

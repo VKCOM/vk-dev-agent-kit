@@ -1,0 +1,35 @@
+name: Publish @vkontakte/dev-mcp
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-dev-mcp
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up repository environment
+        uses: ./.github/actions/setup
+
+      - name: Validation
+        uses: ./.github/actions/validation
+
+      - name: Update npm for trusted publishing
+        run: npm install --global npm@latest
+
+      - name: Publish @vkontakte/dev-mcp
+        run: npm publish ./dev-mcp.tgz --registry https://registry.npmjs.org/ --access public --provenance

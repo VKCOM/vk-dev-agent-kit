@@ -1,0 +1,24 @@
+name: Setup
+description: Set up Node.js, Yarn Classic, and workspace dependencies
+
+inputs:
+  node-version:
+    description: Node.js version
+    default: '24'
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+        registry-url: https://registry.npmjs.org
+
+    - name: Set up Yarn Classic
+      run: npm install --global yarn@1.22.19 --force
+      shell: bash
+
+    - name: Install dependencies
+      run: yarn install --frozen-lockfile --non-interactive
+      shell: bash

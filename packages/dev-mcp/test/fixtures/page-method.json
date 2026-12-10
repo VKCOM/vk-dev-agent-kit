@@ -1,0 +1,32 @@
+{
+  "code": 200,
+  "page": {
+    "type": "method",
+    "contents": {
+      "type": "method",
+      "title": "apps.addSnippet",
+      "description": "Синтетическое описание метода для проверки Markdown.",
+      "text": "Тестовая документация с [относительной ссылкой](method/apps.deleteSnippet).",
+      "path": "method/apps.addSnippet",
+      "page_id": "apps.addSnippet",
+      "is_hidden": false,
+      "params_common_description": "",
+      "params": [
+        {
+          "name": "snippet_id",
+          "type": "integer",
+          "description": "Тестовый идентификатор сниппета.",
+          "is_required": false,
+          "default_value": ""
+        }
+      ],
+      "errors": [
+        {
+          "title": "11003",
+          "description": "Empty filter params"
+        }
+      ],
+      "result_description": "Тестовый ответ:\n\n```json\n{\n  \"response\": \"my_snippet_id\"\n}\n```"
+    }
+  }
+}

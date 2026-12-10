@@ -1,0 +1,27 @@
+stages:
+  - verify
+
+verify:
+  stage: verify
+  image: node:${NODE_VERSION}
+  parallel:
+    matrix:
+      - NODE_VERSION: ['20.20.0', '22', '24']
+  variables:
+    YARN_CACHE_FOLDER: '$CI_PROJECT_DIR/.yarn-cache'
+  cache:
+    key:
+      files:
+        - yarn.lock
+    paths:
+      - .yarn-cache/
+  before_script:
+    - corepack enable
+    - corepack prepare yarn@1.22.19 --activate
+    - yarn install --frozen-lockfile --non-interactive
+  script:
+    - yarn verify
+    - yarn workspace @vkontakte/dev-mcp pack --filename ../../dev-mcp.tgz
+  artifacts:
+    paths:
+      - dev-mcp.tgz

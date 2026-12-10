@@ -1,0 +1,42 @@
+{
+  "name": "vk-dev-agent-kit",
+  "private": true,
+  "version": "0.0.0",
+  "description": "VK developer documentation MCP server and agent skills",
+  "license": "MIT",
+  "author": {
+    "name": "VK",
+    "url": "https://vk.ru"
+  },
+  "packageManager": "yarn@1.22.19",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.20.0"
+  },
+  "scripts": {
+    "build": "yarn workspace @vkontakte/dev-mcp build",
+    "dev": "yarn workspace @vkontakte/dev-mcp dev",
+    "test": "yarn workspace @vkontakte/dev-mcp test",
+    "test:auth": "yarn workspace @vkontakte/dev-mcp test:auth",
+    "typecheck": "yarn workspace @vkontakte/dev-mcp typecheck",
+    "changelog:check": "node scripts/check-changelog.mjs",
+    "test:release": "node --test scripts/check-changelog.test.mjs",
+    "skills:check": "node scripts/prepare-mcp-skills.mjs --check",
+    "format:check": "prettier --check package.json skills.sh.json scripts .github .gitlab-ci.yml README.md CHANGELOG.md CONTRIBUTING.md PUBLISHING.md packages/dev-skills/README.md",
+    "verify": "yarn format:check && yarn changelog:check && yarn test:release && yarn skills:check && yarn workspace @vkontakte/dev-mcp verify"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "prettier": "^3.10.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VKCOM/vk-dev-agent-kit.git"
+  },
+  "homepage": "https://github.com/VKCOM/vk-dev-agent-kit#readme",
+  "bugs": {
+    "url": "https://github.com/VKCOM/vk-dev-agent-kit/issues"
+  }
+}

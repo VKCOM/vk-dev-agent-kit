@@ -1,0 +1,7 @@
+{
+  "name": "vk-mini-apps-publication-assets-tools",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": { "sharp": "0.35.6" }
+}

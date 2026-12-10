@@ -1,0 +1,34 @@
+{
+  "total_count": 5,
+  "items": [
+    {
+      "title": "Библиотеки | vk-mini-apps-router | Навигация в приложении",
+      "description": "article",
+      "page_id": "libraries__router__navigation",
+      "is_hidden": false,
+      "url": "libraries/router/navigation",
+      "search_fragments": {
+        "content": ["Тестовый фрагмент о навигации роутера."]
+      }
+    },
+    {
+      "title": "Библиотеки | vk-mini-apps-router | Справочник | Hooks | useFirstPageCheck",
+      "description": "article",
+      "page_id": "libraries__router__reference__hooks__useFirstPageCheck",
+      "is_hidden": false,
+      "url": "libraries/router/reference/hooks/useFirstPageCheck",
+      "search_fragments": []
+    },
+    {
+      "title": "Библиотеки | vk-mini-apps-router | Типы роутеров",
+      "description": "article",
+      "page_id": "ru__libraries__router__router-types",
+      "is_hidden": false,
+      "url": "libraries/router/router-types",
+      "search_fragments": {
+        "title": "Тестовые типы роутеров",
+        "content": ["Тестовый фрагмент о выборе роутера."]
+      }
+    }
+  ]
+}

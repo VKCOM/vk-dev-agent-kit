@@ -1,0 +1,84 @@
+{
+  "name": "@vkontakte/dev-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing dev.vk.ru documentation search and full-page retrieval as tools for AI agents",
+  "type": "module",
+  "packageManager": "yarn@1.22.19",
+  "license": "MIT",
+  "author": {
+    "name": "VK",
+    "url": "https://vk.ru"
+  },
+  "engines": {
+    "node": ">=20.20.0"
+  },
+  "bin": {
+    "dev-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "test/README.md"
+  ],
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --packages=external --format=esm --platform=node --target=node20.20 --sourcemap --outfile=dist/cli.js && node ../../scripts/prepare-mcp-skills.mjs",
+    "prepack": "node ../../scripts/check-changelog.mjs && yarn build",
+    "dev": "tsx watch src/cli.ts serve",
+    "start": "node dist/cli.js serve",
+    "auth:login": "tsx src/cli.ts auth login",
+    "auth:status": "tsx src/cli.ts auth status",
+    "auth:logout": "tsx src/cli.ts auth logout",
+    "test": "yarn build && vitest run",
+    "test:unit": "vitest run test/unit",
+    "test:component": "vitest run test/component",
+    "test:integration": "yarn build && vitest run test/integration",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "yarn format:check && yarn typecheck && yarn test",
+    "test:auth": "vitest run test/component/auth/codeLogin.test.ts test/component/auth/credentials.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@napi-rs/keyring": "2.1.0",
+    "commander": "^13.1.0",
+    "fs-ext-extra-prebuilt": "2.2.17",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/core": "2.4.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@types/node": "^26.6.2",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^4.1.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VKCOM/vk-dev-agent-kit.git",
+    "directory": "packages/dev-mcp"
+  },
+  "homepage": "https://github.com/VKCOM/vk-dev-agent-kit#readme",
+  "bugs": {
+    "url": "https://github.com/VKCOM/vk-dev-agent-kit/issues"
+  },
+  "keywords": [
+    "vk",
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "documentation",
+    "mini-apps"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

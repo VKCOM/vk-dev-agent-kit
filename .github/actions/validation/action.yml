@@ -1,0 +1,17 @@
+name: Validation
+description: Check formatting, skills, types, build, and tests
+
+runs:
+  using: composite
+  steps:
+    - name: Verify workspaces
+      run: yarn verify
+      shell: bash
+
+    - name: Pack MCP server with bundled skills
+      run: yarn workspace @vkontakte/dev-mcp pack --filename ../../dev-mcp.tgz
+      shell: bash
+
+    - name: Check @vkontakte/dev-mcp archive
+      run: node .github/actions/validation/check-package.cjs
+      shell: bash

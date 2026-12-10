@@ -1,0 +1,4 @@
+export const AUTHORIZATION_TTL_MS = 10 * 60_000;
+export const MAX_STATUS_WAIT_SECONDS = 25;
+export const MILLISECONDS_PER_SECOND = 1000;
+export const AUTH_REQUEST_TIMEOUT_MS = 10_000;
