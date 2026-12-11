@@ -33,7 +33,7 @@ jobs:
         uses: ./.github/actions/validation
 
       - name: Upload package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dev-mcp-node-${{ matrix.node-version }}
           path: dev-mcp.tgz
