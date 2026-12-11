@@ -28,7 +28,7 @@
     "verify": "yarn format:check && yarn changelog:check && yarn test:release && yarn skills:check && yarn workspace @vkontakte/dev-mcp verify"
   },
   "devDependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "prettier": "^3.10.1"
   },
   "repository": {
