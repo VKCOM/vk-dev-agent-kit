@@ -1,39 +1,41 @@
 # VK Dev Agent Kit
 
-Исходники MCP-сервера документации VK и скиллов для ИИ-агентов.
+MCP-сервер документации VK Mini Apps и API ВКонтакте и официальные скиллы для ИИ-агентов.
+
 Используйте их при разработке мини-приложений, игр, плагинов сообществ
 и интеграций с VK API.
 
-## Установка
+- **MCP-сервер** позволяет агенту находить и читать актуальную документацию
+  dev.vk.ru, а также получать скиллы для разработки.
+- **Скиллы** содержат инструкции для выполнения задач и проверки результата.
 
-Для MCP нужен Node.js 20.20+, для установщика скиллов — Node.js 22.20+.
+Скиллы можно установить отдельно или получать через MCP в клиентах
+с поддержкой Skills over MCP.
 
-**MCP.** Добавьте сервер в настройки MCP-клиента:
+## Скиллы
 
-```json
-{
-  "mcpServers": {
-    "vk-dev-mcp": {
-      "command": "npx",
-      "args": ["-y", "@vkontakte/dev-mcp@latest", "serve"]
-    }
-  }
-}
-```
+| Скилл                                                                                    | Для чего                                                                  |
+| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [vk-mini-apps-roadmap](packages/dev-skills/vk-mini-apps-roadmap)                         | Планирование пути от идеи или существующего проекта до запуска.           |
+| [vk-mini-apps-sdk-integration](packages/dev-skills/vk-mini-apps-sdk-integration)         | Подключение SDK, запуск и перенос проекта на VK и OK.                     |
+| [vk-mini-apps-launch-security](packages/dev-skills/vk-mini-apps-launch-security)         | Проверка подписи параметров запуска, авторизации и прав доступа.          |
+| [vk-mini-apps-monetization](packages/dev-skills/vk-mini-apps-monetization)               | Реклама, покупки и подписки; проверка выдачи наград и приобретений.       |
+| [vk-mini-apps-publication-assets](packages/dev-skills/vk-mini-apps-publication-assets)   | Подготовка описаний, иконок, баннеров и других материалов для публикации. |
+| [vk-mini-apps-moderation-precheck](packages/dev-skills/vk-mini-apps-moderation-precheck) | Проверка проекта перед модерацией и разбор замечаний.                     |
+| [vk-mini-apps-platform-feedback](packages/dev-skills/vk-mini-apps-platform-feedback)     | Подготовка сообщений об ошибках и предложений команде VK.                 |
 
-**Скиллы.** MCP предоставляет скиллы клиентам с поддержкой Skills over MCP.
-Для отдельной установки выполните команду из каталога своего приложения:
+## Начать работу
 
-```bash
-npx skills@latest add VKCOM/vk-dev-agent-kit
-```
+**[Подключите MCP и скиллы к своему ИИ-агенту](https://dev.vk.ru/ru/development/mcp)**
 
-## [Документация: Разработка с ИИ-агентами](https://dev.vk.ru/ru/ai-development)
+Подключение к Cursor, Claude Code, Codex и другим клиентам, установка,
+примеры задач и решение проблем — в документации на dev.vk.ru.
 
-Подключение MCP, установка скиллов, примеры задач и ответы на вопросы — на dev.vk.ru.
+## Состав проекта
 
-- [@vkontakte/dev-mcp в npm](https://www.npmjs.com/package/@vkontakte/dev-mcp) — MCP-сервер поиска и чтения документации.
-- [Скиллы](packages/dev-skills) — инструкции и проверки для интеграции SDK, безопасности, монетизации и публикации.
+- [@vkontakte/dev-mcp](packages/dev-mcp) — MCP-сервер, доступный также
+  [в npm](https://www.npmjs.com/package/@vkontakte/dev-mcp).
+- [VK Mini Apps Skills](packages/dev-skills) — набор скиллов для разработки.
 
 ## Участие в проекте
 
