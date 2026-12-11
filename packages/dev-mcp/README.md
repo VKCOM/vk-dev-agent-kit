@@ -1,18 +1,30 @@
 # @vkontakte/dev-mcp
 
-MCP-сервер для поиска и чтения документации [dev.vk.ru](https://dev.vk.ru/ru/guide).
-Работает по stdio и предоставляет скиллы клиентам с поддержкой Skills over MCP.
+MCP-сервер для ИИ-агентов: поиск и чтение документации VK,
+а также доставка скиллов VK Mini Apps для разработки.
 
-## [Документация: Разработка с ИИ-агентами](https://dev.vk.ru/ru/ai-development)
+Подключите сервер к своему ИИ-агенту и используйте его при разработке
+мини-приложений, игр, плагинов сообществ и интеграций с VK API.
+Агент сможет обращаться к актуальным описаниям методов, ограничениям
+и примерам на dev.vk.ru.
 
-Подключение к Cursor, Claude Code, Codex и другим клиентам, вход в VK,
-команды и ответы на вопросы — на dev.vk.ru.
+Вместе с сервером поставляются скиллы — инструкции для выполнения задач
+разработки и проверки проекта. Они доступны через MCP в клиентах
+с поддержкой Skills over MCP; также их можно установить отдельно.
+
+## Начать работу
+
+**[Подключите MCP-сервер к своему ИИ-агенту](https://dev.vk.ru/ru/development/mcp)**
+
+Настройка клиентов, вход через VK ID, подключение скиллов и примеры задач —
+в документации на dev.vk.ru.
 
 ## Ссылки
 
 - [Пакет в npm](https://www.npmjs.com/package/@vkontakte/dev-mcp)
+- [Скиллы VK Mini Apps](https://github.com/VKCOM/vk-dev-agent-kit/tree/master/packages/dev-skills)
 - [История версий](https://github.com/VKCOM/vk-dev-agent-kit/blob/master/CHANGELOG.md)
 - [Исходники](https://github.com/VKCOM/vk-dev-agent-kit/tree/master/packages/dev-mcp)
 - [Внести изменения](https://github.com/VKCOM/vk-dev-agent-kit/blob/master/CONTRIBUTING.md)
-- [Issues](https://github.com/VKCOM/vk-dev-agent-kit/issues)
+- [Сообщить об ошибке или предложить улучшение](https://github.com/VKCOM/vk-dev-agent-kit/issues)
 - [MIT](LICENSE)
