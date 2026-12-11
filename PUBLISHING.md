@@ -7,13 +7,13 @@
 ## Настройки публикации
 
 Workflow [Publish @vkontakte/dev-mcp](.github/workflows/publish.yml) запускается
-вручную на основной ветке и использует GitHub environment `npm`.
+вручную на основной ветке без GitHub environment.
 Параметры Trusted Publisher для пакета `@vkontakte/dev-mcp` в npm:
 
 - GitHub organization: `VKCOM`.
 - Repository: `vk-dev-agent-kit`.
 - Workflow: `publish.yml`.
-- Environment: `npm`.
+- Environment: оставить пустым.
 - Разрешённое действие: `npm publish`.
 
 Публикация проходит через OIDC с `id-token: write`, публичным доступом
