@@ -37,24 +37,65 @@ describe('documentation response validation', () => {
     await expect(response).rejects.toMatchObject({ code: 'INVALID_RESPONSE' });
   });
 
-  it('validates article contents and preserves the requested path', async () => {
+  it.each([false, true])(
+    'preserves article visibility %s and the requested path',
+    async (is_hidden) => {
+      const contents = {
+        type: 'article',
+        title: 'Article',
+        description: '',
+        path: '/article',
+        page_id: 'id',
+        is_hidden,
+        text: 'text',
+      };
+      const { api, fetch } = setup({
+        response: { code: 200, page: { type: 'article', contents } },
+      });
+
+      await expect(
+        api.getDocumentationPage('/article', 'ru', 'fixture-secret'),
+      ).resolves.toMatchObject({ page: { contents } });
+      const url = new URL(String(fetch.mock.calls[0]![0]));
+      expect(url.searchParams.get('page')).toBe('/article');
+      expect(url.searchParams.get('lang')).toBe('ru');
+    },
+  );
+
+  it.each(['article', 'method'] as const)(
+    'reads a public %s page when is_hidden is absent',
+    async (type) => {
+      const contents = {
+        type,
+        title: 'Public page',
+        description: '',
+        path: '/public-page',
+        page_id: 'public-page',
+        text: 'Public documentation',
+      };
+      const { api } = setup({ response: { code: 200, page: { type, contents } } });
+
+      await expect(
+        api.getDocumentationPage('/public-page', 'en', 'fixture-secret'),
+      ).resolves.toMatchObject({ page: { type, contents: { ...contents, is_hidden: false } } });
+    },
+  );
+
+  it.each([null, 'false', 0])('rejects malformed page visibility %s', async (is_hidden) => {
     const contents = {
       type: 'article',
       title: 'Article',
       description: '',
       path: '/article',
       page_id: 'id',
-      is_hidden: false,
+      is_hidden,
       text: 'text',
     };
-    const { api, fetch } = setup({ response: { code: 200, page: { type: 'article', contents } } });
+    const { api } = setup({ response: { code: 200, page: { type: 'article', contents } } });
 
     await expect(
       api.getDocumentationPage('/article', 'ru', 'fixture-secret'),
-    ).resolves.toMatchObject({ page: { contents } });
-    const url = new URL(String(fetch.mock.calls[0]![0]));
-    expect(url.searchParams.get('page')).toBe('/article');
-    expect(url.searchParams.get('lang')).toBe('ru');
+    ).rejects.toBeInstanceOf(DocumentationResponseError);
   });
 
   it.each([

@@ -1,6 +1,6 @@
 {
   "name": "@vkontakte/dev-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server exposing dev.vk.ru documentation search and full-page retrieval as tools for AI agents",
   "type": "module",
   "packageManager": "yarn@1.22.19",
