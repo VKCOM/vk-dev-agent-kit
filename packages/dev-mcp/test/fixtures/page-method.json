@@ -9,7 +9,6 @@
       "text": "Тестовая документация с [относительной ссылкой](method/apps.deleteSnippet).",
       "path": "method/apps.addSnippet",
       "page_id": "apps.addSnippet",
-      "is_hidden": false,
       "params_common_description": "",
       "params": [
         {

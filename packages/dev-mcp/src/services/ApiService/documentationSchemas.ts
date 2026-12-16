@@ -24,7 +24,7 @@ const sharedPageFields = {
   description: z.string(),
   path: z.string(),
   page_id: z.string(),
-  is_hidden: z.boolean(),
+  is_hidden: z.boolean().default(false),
   redirect_to: z.string().optional(),
 };
 
