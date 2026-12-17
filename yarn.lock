@@ -272,12 +272,13 @@
   resolved "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz#f4c663e862f06dc98ca4d453862c46902789a18d"
   integrity sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==
 
-"@modelcontextprotocol/client@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/client/-/client-2.4.0.tgz#855e4dacf19c2a9db49bf55d332628c08d068b6d"
-  integrity sha512-LgrD2OphHuG12vfKFKz6SOnq7bKHQmhGJIAYdD+MZBn2npHEyry6uD8zvktodtl5CQM85MO0anUyD9JwmUmxww==
+"@modelcontextprotocol/client@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/client/-/client-2.5.0.tgz#6886653d40b5b28b94eefb4bb8147ed808cdedd9"
+  integrity sha512-timRBD/kfCcYsLoo8IVonaNJmMx5HHBe74gpdCqShZwykkW9XyhUXbvO6M6Fq1KYrs3bOnJ8VKw36hji8lSscQ==
   dependencies:
-    "@modelcontextprotocol/core" "2.4.0"
+    "@modelcontextprotocol/core" "2.5.0"
+    "@opentelemetry/api" "~1.9.0"
     cross-spawn "^7.0.5"
     eventsource "^3.0.2"
     eventsource-parser "^3.0.8"
@@ -285,10 +286,10 @@
     pkce-challenge "^5.0.0"
     zod "^4.2.0"
 
-"@modelcontextprotocol/core@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/core/-/core-2.4.0.tgz#c7f1a505452c3a0ad666d9a6e78a5804d8d8d0d9"
-  integrity sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==
+"@modelcontextprotocol/core@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/core/-/core-2.5.0.tgz#6a45c6abce7b115b47023ed0cd97749351d6b5bc"
+  integrity sha512-rnEcZtyZm/TLb0jmeeHpq4vRGFqUWjwx/6Jrlp3Bd41xAIDD6V27h8E+551bI6NjRIBybN74dUA5rWdKlKeD4A==
   dependencies:
     zod "^4.2.0"
 
@@ -315,12 +316,13 @@
     zod "^3.25 || ^4.0"
     zod-to-json-schema "^3.25.1"
 
-"@modelcontextprotocol/server@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/server/-/server-2.4.0.tgz#282a61ccbdc531361f03525a33e33283534d6fc7"
-  integrity sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==
+"@modelcontextprotocol/server@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@modelcontextprotocol/server/-/server-2.5.0.tgz#21d282cb248331bd08ad767412aed5b4e53b3f13"
+  integrity sha512-+dFfxiExDbgLF9rvHgEHbgXUwtl2aGjHNcnPZpnlakm8CSqGj6a47tOJhHAvyk2dwiwZurvtszEtmfrfn3iI5g==
   dependencies:
-    "@modelcontextprotocol/core" "2.4.0"
+    "@modelcontextprotocol/core" "2.5.0"
+    "@opentelemetry/api" "~1.9.0"
     zod "^4.2.0"
 
 "@napi-rs/keyring-darwin-arm64@2.1.0":
@@ -400,6 +402,11 @@
     "@napi-rs/keyring-win32-arm64-msvc" "2.1.0"
     "@napi-rs/keyring-win32-ia32-msvc" "2.1.0"
     "@napi-rs/keyring-win32-x64-msvc" "2.1.0"
+
+"@opentelemetry/api@~1.9.0":
+  version "1.9.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/api/-/api-1.9.1.tgz#c1b0346de336ba55af2d5a7970882037baedec05"
+  integrity sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==
 
 "@rollup/rollup-android-arm-eabi@4.68.3":
   version "4.68.3"
