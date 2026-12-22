@@ -1,6 +1,8 @@
 # VK Dev Agent Kit
 
-MCP-сервер документации VK Mini Apps и API ВКонтакте и официальные скиллы для ИИ-агентов.
+Официальный MCP-сервер документации VK
+([@vkontakte/dev-mcp](https://www.npmjs.com/package/@vkontakte/dev-mcp)) и скиллы
+для разработки VK Mini Apps, игр и интеграций с VK API.
 
 Используйте их при разработке мини-приложений, игр, плагинов сообществ
 и интеграций с VK API.
@@ -36,6 +38,7 @@ MCP-сервер документации VK Mini Apps и API ВКонтакте
 - [@vkontakte/dev-mcp](packages/dev-mcp) — MCP-сервер, доступный также
   [в npm](https://www.npmjs.com/package/@vkontakte/dev-mcp).
 - [VK Mini Apps Skills](packages/dev-skills) — набор скиллов для разработки.
+- [Каталог скиллов на skills.sh](https://www.skills.sh/vkcom/vk-dev-agent-kit).
 
 ## Участие в проекте
 
