@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.VKCOM/dev-mcp",
+  "title": "VK Developer MCP",
+  "description": "Official VK MCP server for developer documentation and VK Mini Apps skills.",
+  "version": "0.1.2",
+  "websiteUrl": "https://dev.vk.ru/ru/development/mcp",
+  "repository": {
+    "url": "https://github.com/VKCOM/vk-dev-agent-kit",
+    "source": "github",
+    "subfolder": "packages/dev-mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@vkontakte/dev-mcp",
+      "version": "0.1.2",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

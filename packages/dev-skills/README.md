@@ -31,6 +31,7 @@
 
 ## Ссылки
 
+- [Каталог скиллов на skills.sh](https://www.skills.sh/vkcom/vk-dev-agent-kit)
 - [Исходники скиллов](https://github.com/VKCOM/vk-dev-agent-kit/tree/master/packages/dev-skills)
 - [Внести изменения](../../CONTRIBUTING.md)
 - [Сообщить об ошибке или предложить улучшение](https://github.com/VKCOM/vk-dev-agent-kit/issues)

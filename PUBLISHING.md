@@ -52,6 +52,7 @@ Workflow [Publish @vkontakte/dev-mcp](.github/workflows/publish.yml) запус�
 1. Измените `version` в `packages/dev-mcp/package.json` отдельным pull request.
    Используйте версию, которой ещё нет в npm. В том же PR добавьте в `CHANGELOG.md`
    секцию с этим номером и опишите изменения MCP и поставляемых скиллов.
+   Обновите тот же номер в `server.json`: в `version` и `packages[0].version`.
 2. Проверьте проект и пакет из корня репозитория:
 
    ```bash
@@ -80,3 +81,21 @@ Workflow [Publish @vkontakte/dev-mcp](.github/workflows/publish.yml) запус�
    [README пакета](packages/dev-mcp/README.md). MCP предоставляет скиллы клиентам
    с поддержкой Skills over MCP; отдельная установка описана в
    [README скиллов](packages/dev-skills/README.md).
+
+## MCP Registry
+
+[server.json](server.json) описывает сервер для официального MCP Registry.
+Его `name` должен совпадать с `mcpName` в опубликованном npm-пакете:
+`io.github.VKCOM/dev-mcp`. Для первого добавления выпустите новую npm-версию
+с этим маркером.
+
+После публикации npm-пакета установите `mcp-publisher` и войдите с правами
+на namespace VKCOM по [инструкции реестра](https://modelcontextprotocol.io/registry/quickstart).
+Затем выполните:
+
+```bash
+mcp-publisher validate server.json
+mcp-publisher publish server.json
+```
+
+Это отдельная операция: наличие файлов в GitHub ещё не регистрирует сервер.

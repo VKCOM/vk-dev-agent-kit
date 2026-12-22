@@ -1,8 +1,8 @@
 {
   "name": "vk-dev-agent-kit",
   "private": true,
-  "version": "0.0.0",
-  "description": "VK developer documentation MCP server and agent skills",
+  "version": "0.1.2",
+  "description": "Official VK documentation MCP server and agent skills for building VK Mini Apps, games, and VK API integrations",
   "license": "MIT",
   "author": {
     "name": "VK",
