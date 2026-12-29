@@ -28,7 +28,7 @@
 
 ## Начать работу
 
-**[Подключите MCP и скиллы к своему ИИ-агенту](https://dev.vk.ru/ru/development/mcp)**
+**[Подключите MCP и скиллы к своему ИИ-агенту](https://dev.vk.ru/development/mcp)**
 
 Подключение к Cursor, Claude Code, Codex и другим клиентам, установка,
 примеры задач и решение проблем — в документации на dev.vk.ru.
@@ -48,7 +48,12 @@
 - [Сообщить об ошибке или предложить улучшение](https://github.com/VKCOM/vk-dev-agent-kit/issues)
 - [MIT](LICENSE)
 
+## Ресурсы
+
+Документация [VK Games](https://dev.vk.ru/games/overview) и [VK Mini Apps](https://dev.vk.ru/mini-apps/overview).
+
 Другие инструменты VK: [VK Bridge](https://github.com/VKCOM/vk-bridge),
 [VKUI](https://github.com/VKCOM/VKUI),
+[VK Mini Apps Router](https://github.com/VKCOM/vk-mini-apps-router),
 [Create VK Mini App](https://github.com/VKCOM/create-vk-mini-app),
 [VK Mini Apps Deploy](https://github.com/VKCOM/vk-miniapps-deploy).

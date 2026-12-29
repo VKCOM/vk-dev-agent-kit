@@ -14,7 +14,7 @@
 
 ## Начать работу
 
-**[Подключите MCP-сервер к своему ИИ-агенту](https://dev.vk.ru/ru/development/mcp)**
+**[Подключите MCP-сервер к своему ИИ-агенту](https://dev.vk.ru/development/mcp)**
 
 Настройка Cursor, Claude Code, Codex, вход через VK ID, подключение скиллов
 и примеры задач — в документации на dev.vk.ru.

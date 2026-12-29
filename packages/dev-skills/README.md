@@ -24,7 +24,7 @@
 с MCP-сервером [@vkontakte/dev-mcp](https://www.npmjs.com/package/@vkontakte/dev-mcp).
 Клиенты с поддержкой Skills over MCP могут получать их через сервер.
 
-**[Выберите и установите скиллы для своего ИИ-агента](https://dev.vk.ru/ru/development/mcp)**
+**[Выберите и установите скиллы для своего ИИ-агента](https://dev.vk.ru/development/mcp)**
 
 Подробное описание скиллов, установка, обновление и примеры задач —
 в документации на dev.vk.ru.
