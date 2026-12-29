@@ -1,0 +1,7 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "VK Dev Agent Kit",
+  "description": "Official VK documentation MCP server and agent skills for building and porting HTML5 games to VK Games, developing VK Mini Apps and community plugins, and integrating VK Bridge and VK API.",
+  "folders": ["packages/dev-mcp", "packages/dev-skills"],
+  "excludeFolders": ["packages/dev-mcp/test"]
+}
